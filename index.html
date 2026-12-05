@@ -489,6 +489,8 @@
     .flip-card { top: 50%; left: 50%; right: auto; width: min(78%,360px); height: 90%; transform: translate(-50%,-50%); }
     @media (min-width: 641px) and (max-width: 900px) { .product-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 28px; } }
     @media (max-width: 640px) { .product-grid { grid-template-columns: 1fr; gap: 12px; } .flip-card { top: 50%; left: 50%; right: auto; width: 72%; height: 90%; transform: translate(-50%,-50%); } }
+    .product .product-visual { order: 1; }
+    .product .product-copy { order: 2; }
 </style>
 </head>
 <body>
@@ -519,21 +521,21 @@
           <p>Velas artesanales con formas, aromas y colores que convierten cualquier rincón en tu lugar favorito.</p>
           <div class="hero-links">
             <a class="button" href="#coleccion">Descubrir colección <span class="button__arrow" aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#aromas">Encuentra tu mood <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#aromas">Encuentra tu mood</a>
           </div>
         </div>
         <div class="hero-art" data-reveal aria-label="Colección de velas navideñas">
           <div class="hero-photo photo-wrap"><img data-photo="hero" alt="Arte de la colección diciembre club de Oh, qué Vela!" fetchpriority="high"></div>
           <div class="hero-small photo-wrap"><img data-photo="glassGinger" alt="Vela Ginger Bread en vaso de vidrio" loading="lazy"></div>
-          <div class="hero-sticker" aria-label="Hechas a mano"><span>Hechas con cariño</span><strong>✦</strong></div>
+          
           <span class="hero-caption">Una luz para cada mood</span>
         </div>
       </div>
-      <div class="hero-foot page-width"><span>Hechas a mano · en México</span><span><span class="sparkle">✦</span> Colección insignia <span class="sparkle">✦</span></span><span>01 — 04</span></div>
+      
     </section>
     <div class="melt" style="--next:var(--olive);--from:var(--cream)" aria-hidden="true"><svg viewBox="0 0 1440 74" preserveAspectRatio="none"><path d="M0 0H1440V18 C1380 18 1380 58 1320 58 C1260 58 1260 18 1200 18 C1140 18 1140 44 1080 44 C1020 44 1020 18 960 18 C900 18 900 70 840 70 C780 70 780 18 720 18 C660 18 660 70 600 70 C540 70 540 18 480 18 C420 18 420 44 360 44 C300 44 300 18 240 18 C180 18 180 58 120 58 C60 58 60 18 0 18Z"/></svg></div>
 
-    <section class="product product--pine" id="coleccion" aria-labelledby="pine-title">
+    <section class="product product--pine product--reverse" id="coleccion" aria-labelledby="pine-title">
       <div class="product-grid page-width">
         <div class="product-copy" data-reveal>
           <div class="product-meta"><p class="eyebrow">Pieza insignia · Pino</p><span class="product-number">01</span></div>
@@ -583,7 +585,7 @@
     </section>
     <div class="melt" style="--next:var(--yellow);--from:var(--pink)" aria-hidden="true"><svg viewBox="0 0 1440 74" preserveAspectRatio="none"><path d="M0 0H1440V18 C1380 18 1380 58 1320 58 C1260 58 1260 18 1200 18 C1140 18 1140 44 1080 44 C1020 44 1020 18 960 18 C900 18 900 70 840 70 C780 70 780 18 720 18 C660 18 660 70 600 70 C540 70 540 18 480 18 C420 18 420 44 360 44 C300 44 300 18 240 18 C180 18 180 58 120 58 C60 58 60 18 0 18Z"/></svg></div>
 
-    <section class="product product--deer" aria-labelledby="deer-title">
+    <section class="product product--deer product--reverse" aria-labelledby="deer-title">
       <div class="product-grid page-width">
         <div class="product-copy" data-reveal>
           <div class="product-meta"><p class="eyebrow">Pieza insignia · Sorpresa</p><span class="product-number">03</span></div>
